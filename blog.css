@@ -1,0 +1,258 @@
+* {
+padding: 0;
+margin: 0;
+box-sizing: border-box;
+}
+
+.titulo{
+color: #000000;
+font-family: "Poppins", Arial, sans-serif;
+font-size: 24px;
+font-weight: 700;
+padding-bottom: 4vh;
+}
+    
+.perfil {
+width: 160px;
+height: 160px;
+border-radius: 50%;
+object-fit: cover;
+}
+    
+body {
+display: flex;
+flex-direction: row;
+flex-wrap: wrap;
+font-family: "Montserrat", Arial, sans-serif;
+}
+    
+header {
+width: 22%;
+text-align: center;
+padding-top: 2em;
+background: rgba(0, 0, 0, 0.04);
+padding-left: 3em;
+padding-right: 3em;
+position: sticky;
+top: 0;
+height: 100vh;
+display: flex;
+flex-direction: column;
+justify-content: space-between;
+}
+    
+ul {
+    font-family: "Montserrat", sans-serif;
+    }
+    
+    li {
+    font-weight: 700;
+    list-style: none;
+    margin-top: 1vh;
+    }
+    
+    a {
+    color: #000000B3;
+    text-decoration: none;
+    transition: 0.2s;
+    }
+    
+    a:hover {
+    text-decoration: underline;
+    scale: calc(1.05);
+    color: #000000;
+    }
+    
+    .news {
+    font-size: 18px;
+    font-weight: 700;
+    color: #000000CC;
+    font-family: "Poppins", Arial, sans-serif;
+    }
+
+    .emailadress {
+        padding-right: 40px;
+        background: #fff;
+        border: 1px solid #ece4d5;
+        color: rgba(0, 0, 0, 0.4);
+        height: 52px;
+        font-size: 14px;
+        text-align: center;
+        position: relative;
+        }
+
+    .Newsletter>svg{
+        bottom: 55px;
+        width: 17px;
+        left: 280px;
+        position: absolute;
+        }
+        
+        .Newsletter {
+        top: 40px;
+        margin-bottom: 4vh;
+        }
+        
+        #selecionado a{ 
+        font-weight: 700;
+        text-decoration: underline;
+        text-underline-offset: 7px;
+        color: #000000;
+        }
+        
+        .topo {
+            text-transform: uppercase;
+            font-size: 13px;
+            font-family: "Montserrat", arial, sans-serif;
+            border-bottom: 2px solid rgba(0, 0, 0, 0.1);
+            letter-spacing: 1px;
+            margin-bottom: 10px;
+            }
+            
+            .casa {
+            color: rgba(0, 0, 0, 0.5);
+            }
+            
+            section {
+            background-color: #ccb78f;
+            padding: 6.5em 24em;
+            position: absolute;
+            display: flex;
+            margin-left: 22%;
+            width: 100%;
+            }
+            
+            .minhacolecao {
+            font-family: "Poppins", arial, sans-serif;
+            font-weight: 800;
+            color: #000000;
+            font-size: 40px;
+            margin-bottom: 0;
+            position: absolute;
+            margin-top: 5vh;
+            }
+
+        .rodape {
+
+            background-color: #242423;
+            margin-left: 22%;
+            height: 500px;
+            width: 78%;
+            display: flex;
+            }
+
+            .col-md {
+                width: 400px;
+                margin-left: 20vh;
+                }
+                
+                .mini {
+                height: 100px;
+                width: 100px;
+                object-fit: cover;
+                }
+                
+                .rodamao {
+                color:#fff;
+                margin-top: 4vh;
+                margin-bottom: 6vh;
+                }
+                
+                .col-md img{
+                margin: -1.5px;
+                margin-top: -1vh;
+                }
+                
+                .rodadedo {
+                color:#fff;
+                margin-top: 4vh;
+                margin-bottom: 6vh
+                }
+                
+                .date {
+                color: rgba(255, 255, 255, 0.5);
+                font-size: 14px;
+                font-family: "Montserrat", arial, sans-serif;
+                border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+                margin-bottom: 1rem;
+                padding-bottom: 0.5rem;
+                }
+                
+                .date>span {
+                color: #ffffffcc;
+                }
+                
+                .pri {
+                margin-left: 4rem;
+                }
+                
+                .seg {
+                margin-left: 5rem;   
+                }
+                
+                .ter {
+                margin-left: 3.7rem;    
+                }
+                
+                .qua {
+                margin-left: 5.3rem;   
+                }
+                
+                .qui {
+                margin-left: 6.6rem;    
+                }
+                
+                .rodadedin {
+                color:#fff;
+                margin-top: 4vh;
+                margin-bottom: 6vh;
+                display: flex;
+                }
+                
+                .canto {
+                margin-left: 7vh;
+                font-size: 14px;
+                }
+                
+                .contato {
+                color: #FFFFFF;
+                font-family: "Montserrat", arial, sans-serif;
+                }
+                
+                .endereco {
+                color: #FFFFFF80
+                }
+                
+                .copy {
+                position: absolute;
+                top: 1800px;
+                right: 700px;
+                color: rgba(248, 246, 246, 0.721);
+                font-family: "Montserrat", arial, sans-serif;
+                font-size: 14px;
+                }
+                
+                span svg{
+                width: 20px;
+                height: 20px;
+                margin-right: 2vh;
+                }
+                
+                .copy svg {
+                height: 20px;
+                width: 20px;
+                }
+                
+                #heart {
+                    font-size: 16px;
+                }
+
+                h4 {
+                    text-transform: uppercase;
+                    padding-top: 5vh;
+                    font-family: "Poppins", Arial, sans-serif;
+                    font-size: 16px;
+                    letter-spacing: 3px;
+                    color:#000000CC;
+                    
+                    }

@@ -1,0 +1,376 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    }
+    
+    .titulo{
+    color: #000000;
+    font-family: "Poppins", Arial, sans-serif;
+    font-size: 24px;
+    font-weight: 700;
+    padding-bottom: 4vh;
+    }
+    
+    .perfil {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    object-fit: cover;
+    }
+    
+    body {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    font-family: "Montserrat", Arial, sans-serif;
+    }
+    
+    header {
+    width: 22%;
+    text-align: center;
+    padding-top: 2em;
+    background: rgba(0, 0, 0, 0.04);
+    padding-left: 3em;
+    padding-right: 3em;
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    }
+    
+    main {
+    width: 78%;
+    }
+    
+    section {
+    width: 100%;
+    display: flex;
+    }
+    
+    ul {
+    font-family: "Montserrat", sans-serif;
+    }
+    
+    li {
+    font-weight: 700;
+    list-style: none;
+    margin-top: 1vh;
+    }
+    
+    a {
+    color: #000000B3;
+    text-decoration: none;
+    transition: 0.2s;
+    }
+    
+    a:hover {
+    text-decoration: underline;
+    scale: calc(1.05);
+    color: #000000;
+    }
+    
+    .news {
+    font-size: 18px;
+    font-weight: 700;
+    color: #000000CC;
+    font-family: "Poppins", Arial, sans-serif;
+    }
+    
+    .fotinha {
+    height: 100vh;
+    width: 116%;
+    object-fit: cover;
+    }
+    
+    input {
+    margin-top: 2vh;
+    }
+    
+    .emailadress {
+    padding-right: 40px;
+    background: #fff;
+    border: 1px solid #ece4d5;
+    color: rgba(0, 0, 0, 0.4);
+    height: 52px;
+    font-size: 14px;
+    text-align: center;
+    position: relative;
+    }
+    
+    .Newsletter>svg{
+    bottom: 55px;
+    width: 17px;
+    left: 280px;
+    position: absolute;
+    }
+    
+    .Newsletter {
+    top: 40px;
+    margin-bottom: 4vh;
+    }
+    
+    #selecionado a{ 
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 7px;
+    color: #000000;
+    }
+    
+    .subhead {
+    z-index: 2;
+    position: relative;
+    font-size: 24px;
+    color: #bfbfbfcb;
+    font-weight: 400;
+    font-family: "Montserrat", arial, sans-serif;
+    }
+    
+    .bigletter{
+    bottom: 14px;
+    right: 40px;
+    color: #ededed;
+    font-size: 70px;
+    line-height: 1;
+    font-family: "Poppins", arial, sans-serif;
+    font-weight: 900;
+    }
+    
+    #primeira {
+        background-color: #f8f9fa;
+    }
+    
+    .desc {
+    padding-left: 140px;
+    padding-top: 220px;
+    }
+    
+    .mb4{
+    color: #bfbfbf;;
+    font-family: "Montserrat", arial, sans-serif;
+    font-weight: 600;
+    }
+    
+    h1 , .mb4 {
+    font-size: 40px;
+    font-weight: 800;
+    }
+    
+    .desc>p {
+    z-index: 2;
+    font-size: 18px ;
+    font-weight: 400;
+    color: #999999;
+    }
+    
+    .desc>h3 {
+    z-index: 2;
+    font-size: 40px ;
+    color: rgba(0, 0, 0, 0.8);
+    font-weight: 400;
+    font-family: "Herr Von Muellerhoff";
+    margin-top: 2vh;
+    }
+    
+    .mb4 {
+    color: #000000;
+    }
+    
+    .desc>h1 {
+    margin-top: -4vh;
+    position: relative;
+    line-height: 7vh;
+    }
+    
+    .redesocial {
+    height: 100%
+    }
+    
+    .redevizinha {
+        display: flex;
+    }
+    
+    .redevizinha>li {
+    display: inline-block;
+    width: 50px;
+    height: 50px;
+    margin-right: 27px;
+    border-radius: 50%;
+    background-color: white;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    }
+    
+    .redevizinha>li>a {
+    height: 50%
+    }
+    
+    h1 , .mb4 span {
+    color: #ccb78f;
+    }
+
+    h4 {
+    text-transform: uppercase;
+    padding-top: 5vh;
+    font-family: "Poppins", Arial, sans-serif;
+    font-size: 16px;
+    letter-spacing: 3px;
+    color:#000000CC;
+    
+    }
+    
+    .mulheres {
+    flex-direction: column;
+    text-align: center;
+    }
+    
+    .poses {
+    display: flex;
+    margin-top: 7vh;
+    padding-left: 20vh;
+    margin-bottom: 7vh;
+    }
+    
+    .modelo {
+    height: 210px;
+    width: 210px;
+    object-fit: cover;
+    }
+    
+    .rodape {
+    
+    background-color: #242423;
+    margin-left: 22%;
+    height: 500px;
+    width: 78%;
+    display: flex;
+    
+    }
+    
+    .col-md {
+    width: 400px;
+    margin-left: 20vh;
+    }
+    
+    .mini {
+    height: 100px;
+    width: 100px;
+    object-fit: cover;
+    }
+    
+    .rodamao {
+    color:#fff;
+    margin-top: 4vh;
+    margin-bottom: 6vh;
+    }
+    
+    .col-md img{
+    margin: -1.5px;
+    margin-top: -1vh;
+    }
+    
+    .rodadedo {
+    color:#fff;
+    margin-top: 4vh;
+    margin-bottom: 6vh
+    }
+    
+    .date {
+    color: rgba(255, 255, 255, 0.5);
+    font-size: 14px;
+    font-family: "Montserrat", arial, sans-serif;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+    }
+    
+    .date>span {
+    color: #ffffffcc;
+    }
+    
+    .pri {
+    margin-left: 4rem;
+    }
+    
+    .seg {
+    margin-left: 5rem;   
+    }
+    
+    .ter {
+    margin-left: 3.7rem;    
+    }
+    
+    .qua {
+    margin-left: 5.3rem;   
+    }
+    
+    .qui {
+    margin-left: 6.6rem;    
+    }
+    
+    .rodadedin {
+    color:#fff;
+    margin-top: 4vh;
+    margin-bottom: 6vh;
+    display: flex;
+    }
+    
+    .canto {
+    margin-left: 7vh;
+    font-size: 14px;
+    }
+    
+    .contato {
+    color: #FFFFFF;
+    font-family: "Montserrat", arial, sans-serif;
+    }
+    
+    .endereco {
+    color: #FFFFFF80
+    }
+    
+    .copy {
+    position: absolute;
+    top: 1800px;
+    right: 700px;
+    color: rgba(248, 246, 246, 0.721);
+    font-family: "Montserrat", arial, sans-serif;
+    font-size: 14px;
+    }
+    
+    span svg{
+    width: 20px;
+    height: 20px;
+    margin-right: 2vh;
+    }
+    
+    .copy svg {
+    height: 20px;
+    width: 20px;
+    }
+    
+    #heart {
+        font-size: 16px;
+    }
+
+    .lupa{
+        overflow: hidden; 
+        display: inline-block;
+        cursor: zoom-in; 
+        }
+        
+        .lupa img {
+        transition: transform 0.3s ease filter 0.3s ease;
+        display: block;
+        }
+        
+        
+        .lupa:hover img {
+        transform: scale(1.05); 
+        filter: brightness(90%); 
+        transform: scale(1.2);
+        }
